@@ -14,7 +14,40 @@ We combine logistic regression, exhaustive budget-constrained predictor selectio
 | Budget 7 | 7 | **0.24909** |
 | Budget 10 | 10 | 0.24774 |
 
-**Budget 7 captured 91.1% of budget 10's improvement over intention alone, using 30% fewer optional predictor groups under equal costs.** The held-out gap was 0.00135. Nested validation selected budgets 6–7 across all five outer folds, although the mean performance gap was 0.00408 and only one outer fold met the illustrative 0.003 tolerance.
+**Budget 7 captured 91.1% of budget 10's improvement over intention alone, using 30% fewer optional predictor groups under equal costs.** It reduced held-out log loss by 0.01383 relative to intention alone. The gap to budget 10 was 0.00135.
+
+### Model comparison
+
+Adding age, family income, and 2020 voting history improved prediction under both model specifications.
+
+| Model | Parameters | Validation log loss | AIC | BIC |
+|---|---:|---:|---:|---:|
+| Intention only | 5 | 0.26296 | 13,545.9 | 13,586.7 |
+| Pooled | 9 | 0.24748 | 12,750.4 | **12,823.8** |
+| Separate by intention | 25 | **0.24674** | **12,719.2** | 12,923.1 |
+
+Pooled regression achieved nearly the same predictive performance with fewer parameters and the lowest BIC, motivating its use in the exhaustive search.
+
+### Cost sensitivity
+
+At budget 7, doubling or tripling predictor prices changed the optimal set in 20 of 42 scenarios. While income ranked first when evaluated individually, 2020 voting history was harder to replace within the optimized combination.
+
+| Price increase from 1 to 3 | Extra validation log loss |
+|---|---:|
+| Family income | 0.00031 |
+| 2020 voting history | 0.00123 |
+| Voting history and registration | 0.00199 |
+| Socioeconomic and household predictors | 0.00293 |
+
+![Price sensitivity at fixed budget seven](figures/report/04-price-sensitivity-compact.png)
+
+### Robustness
+
+- **Nested validation:** Selected budgets 6–7 across all five outer folds. Income and 2020 voting history appeared in every selected set. The mean outer performance gap was 0.00408, and one of five folds met the illustrative 0.003 tolerance.
+- **Paired bootstrap:** Across 10,000 resamples of training-fold prediction losses, the middle 95% of budget-7 versus budget-10 gaps ranged from 0.00128 to 0.00330.
+- **Survey weighting:** Refitting and scoring the frozen predictor sets with registered-voter weights narrowed the held-out gap from 0.00135 to 0.00021.
+
+![Stability across nested validation folds](figures/report/05-nested-stability-compact.png)
 
 ## Approach
 
@@ -78,4 +111,4 @@ The nested search supports resuming from its checkpoints.
 
 ## Contributions
 
-Ray Zhou — modeling implementation and analysis. Arielle Rosenthal — data preprocessing and exploration. Both collaborators designed the pipeline and contributed to the report and presentations. ORCS 4200E, Columbia University, Fall 2026.
+Collaborative research project spanning data preparation, statistical modeling, experimental design, and evaluation. My primary contributions were the modeling implementation, constrained optimization, robustness analysis, and reproducibility tooling. Both collaborators contributed to the research design and communication of results.
