@@ -1,0 +1,17 @@
+predictor_group,selected_folds,completed_outer_folds
+age,2,5
+faminc,5,5
+no_vote_2020,5,5
+gender4,0,5
+raceeth,3,5
+region,1,5
+urbancity,0,5
+marstat,4,5
+educ,2,5
+ownhome,4,5
+employ,3,5
+newsint,0,5
+votereg,0,5
+pid7,0,5
+ideo5,1,5
+presvote16post,2,5

@@ -1,0 +1,31 @@
+Nested budget selection stability
+Tolerance: 0.003
+Budget 7 selected: 2 of 5 folds
+Outer gap within tolerance: 1 of 5 folds
+Respondent-weighted mean outer gap: +0.004081
+Candidate failures across searches: 0
+
+ outer_fold  selected_budget  extra_outer_log_loss  within_tolerance
+          1                6             +0.005119             False
+          2                6             +0.003824             False
+          3                7             +0.003947             False
+          4                7             +0.002513              True
+          5                6             +0.005003             False
+
+predictor_group  selected_folds
+         faminc               5
+   no_vote_2020               5
+        marstat               4
+        ownhome               4
+         employ               3
+        raceeth               3
+            age               2
+           educ               2
+ presvote16post               2
+          ideo5               1
+         region               1
+        gender4               0
+        newsint               0
+           pid7               0
+      urbancity               0
+        votereg               0

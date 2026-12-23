@@ -1,7 +1,12 @@
 /Oral Pitch.pdf
-/data/
+/corrected-report.pdf
+/final-report.pdf
+/archive/
+/data/*
+!/data/predictor_groups.json
 /.venv/
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 .DS_Store
+/work/

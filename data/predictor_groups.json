@@ -1,0 +1,101 @@
+{
+  "intent": [
+    "intent_plan_before_Nov_5",
+    "intent_probably",
+    "intent_undecided",
+    "intent_no"
+  ],
+  "age": [
+    "age"
+  ],
+  "faminc": [
+    "faminc",
+    "faminc_missing"
+  ],
+  "no_vote_2020": [
+    "no_vote_2020"
+  ],
+  "gender4": [
+    "gender4_2",
+    "gender4_3"
+  ],
+  "raceeth": [
+    "raceeth_2",
+    "raceeth_3",
+    "raceeth_4",
+    "raceeth_8"
+  ],
+  "region": [
+    "region_2",
+    "region_3",
+    "region_4"
+  ],
+  "urbancity": [
+    "urbancity_2",
+    "urbancity_3",
+    "urbancity_4",
+    "urbancity_5"
+  ],
+  "marstat": [
+    "marstat_2",
+    "marstat_3",
+    "marstat_4",
+    "marstat_5",
+    "marstat_6"
+  ],
+  "educ": [
+    "educ_2",
+    "educ_3",
+    "educ_4",
+    "educ_5",
+    "educ_6"
+  ],
+  "ownhome": [
+    "ownhome_2",
+    "ownhome_3"
+  ],
+  "employ": [
+    "employ_2",
+    "employ_3",
+    "employ_4",
+    "employ_5",
+    "employ_6",
+    "employ_7",
+    "employ_8",
+    "employ_9"
+  ],
+  "newsint": [
+    "newsint_2",
+    "newsint_3",
+    "newsint_4",
+    "newsint_7"
+  ],
+  "votereg": [
+    "votereg_2",
+    "votereg_3"
+  ],
+  "pid7": [
+    "pid7_2",
+    "pid7_3",
+    "pid7_4",
+    "pid7_5",
+    "pid7_6",
+    "pid7_7",
+    "pid7_8"
+  ],
+  "ideo5": [
+    "ideo5_2",
+    "ideo5_3",
+    "ideo5_4",
+    "ideo5_5",
+    "ideo5_6"
+  ],
+  "presvote16post": [
+    "presvote16post_2",
+    "presvote16post_3",
+    "presvote16post_4",
+    "presvote16post_5",
+    "presvote16post_6",
+    "presvote16post_7"
+  ]
+}

@@ -1,0 +1,12 @@
+schedule,budget,cost,predictors,cv_log_loss,marginal_gain,gap_to_best_in_range
+Equal cost,0,0,Intention only,0.26290595769025077,,0.024010953436660987
+Equal cost,1,1,no_vote_2020,0.255371328655536,0.007534629034714746,0.01647632440194624
+Equal cost,2,2,faminc + no_vote_2020,0.24939232480660448,0.005979003848931547,0.010497320553014694
+Equal cost,3,3,faminc + no_vote_2020 + ownhome,0.24672643925012697,0.0026658855564775097,0.007831434996537184
+Equal cost,4,4,faminc + no_vote_2020 + raceeth + employ,0.24457881534769577,0.0021476239024312005,0.005683811094105984
+Equal cost,5,5,faminc + no_vote_2020 + raceeth + employ + presvote16post,0.24325349358549175,0.0013253217622040125,0.004358489331901971
+Equal cost,6,6,faminc + no_vote_2020 + raceeth + marstat + employ + presvote16post,0.2419469789917801,0.001306514593711644,0.0030519747381903273
+Equal cost,7,7,faminc + no_vote_2020 + raceeth + marstat + ownhome + employ + presvote16post,0.24102777285045263,0.0009192061413274832,0.002132768596862844
+Equal cost,8,8,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ + presvote16post,0.2402778489406988,0.0007499239097538135,0.0013828446871090305
+Equal cost,9,9,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + presvote16post,0.23957803715568707,0.0006998117850117447,0.0006830329020972858
+Equal cost,10,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,0.23889500425358978,0.0006830329020972858,0.0

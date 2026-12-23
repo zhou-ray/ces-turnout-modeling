@@ -1,0 +1,64 @@
+type,price_raised_for,price_per_affected_predictor,equal_cost_winner_still_affordable,winner_changed,cost,winning_predictors,entered,left,cv_log_loss,extra_log_loss_vs_equal_cost
+Individual,Age,1,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,Age,2,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,Age,3,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,Family income,1,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,Family income,2,False,True,7,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ,region,faminc,0.2417661273565209,0.00030464619691705774
+Individual,Family income,3,False,True,7,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ,region,faminc,0.2417661273565209,0.00030464619691705774
+Individual,2020 voting history,1,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,2020 voting history,2,False,True,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,,ownhome,0.2424288672626352,0.0009673861030313757
+Individual,2020 voting history,3,False,True,7,faminc + raceeth + marstat + educ + ownhome + employ + presvote16post,presvote16post,no_vote_2020,0.2426880612154957,0.0012265800558918516
+Individual,Gender,1,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,Gender,2,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,Gender,3,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,Race and ethnicity,1,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,Race and ethnicity,2,False,True,7,faminc + no_vote_2020 + region + marstat + ownhome + employ + ideo5,region + ideo5,raceeth + educ,0.24178810302005752,0.0003266218604536797
+Individual,Race and ethnicity,3,False,True,7,faminc + no_vote_2020 + region + marstat + ownhome + employ + ideo5,region + ideo5,raceeth + educ,0.24178810302005752,0.0003266218604536797
+Individual,Region,1,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,Region,2,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,Region,3,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,Urbanicity,1,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,Urbanicity,2,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,Urbanicity,3,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,Marital status,1,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,Marital status,2,False,True,7,faminc + no_vote_2020 + raceeth + educ + ownhome + employ + presvote16post,presvote16post,marstat,0.24181544854185022,0.000353967382246384
+Individual,Marital status,3,False,True,7,faminc + no_vote_2020 + raceeth + educ + ownhome + employ + presvote16post,presvote16post,marstat,0.24181544854185022,0.000353967382246384
+Individual,Education,1,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,Education,2,False,True,7,faminc + no_vote_2020 + raceeth + marstat + ownhome + employ + presvote16post,presvote16post,educ,0.24152977828202551,6.829712242167885e-05
+Individual,Education,3,False,True,7,faminc + no_vote_2020 + raceeth + marstat + ownhome + employ + presvote16post,presvote16post,educ,0.24152977828202551,6.829712242167885e-05
+Individual,Homeownership,1,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,Homeownership,2,False,True,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ + presvote16post,presvote16post,ownhome,0.2415736453953559,0.0001121642357520547
+Individual,Homeownership,3,False,True,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ + presvote16post,presvote16post,ownhome,0.2415736453953559,0.0001121642357520547
+Individual,Employment,1,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,Employment,2,False,True,7,age + faminc + no_vote_2020 + raceeth + marstat + educ + ownhome,age,employ,0.24162202102785973,0.00016053986825589894
+Individual,Employment,3,False,True,7,age + faminc + no_vote_2020 + raceeth + marstat + educ + ownhome,age,employ,0.24162202102785973,0.00016053986825589894
+Individual,News interest,1,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,News interest,2,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,News interest,3,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,Voter registration,1,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,Voter registration,2,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,Voter registration,3,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,Party identification,1,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,Party identification,2,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,Party identification,3,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,Ideology,1,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,Ideology,2,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,Ideology,3,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,2016 presidential vote,1,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,2016 presidential vote,2,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Individual,2016 presidential vote,3,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Conceptual,Demographics,1,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Conceptual,Demographics,2,False,True,7,faminc + no_vote_2020 + region + marstat + ownhome + employ + ideo5,region + ideo5,raceeth + educ,0.24178810302005752,0.0003266218604536797
+Conceptual,Demographics,3,False,True,7,faminc + no_vote_2020 + region + marstat + ownhome + employ + ideo5,region + ideo5,raceeth + educ,0.24178810302005752,0.0003266218604536797
+Conceptual,Socioeconomic and household,1,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Conceptual,Socioeconomic and household,2,False,True,7,age + faminc + no_vote_2020 + raceeth + ideo5 + presvote16post,age + ideo5 + presvote16post,marstat + educ + ownhome + employ,0.243746175745144,0.0022846945855401757
+Conceptual,Socioeconomic and household,3,False,True,7,age + faminc + no_vote_2020 + raceeth + ideo5,age + ideo5,marstat + educ + ownhome + employ,0.24439196523186626,0.0029304840722624292
+Conceptual,Geography,1,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Conceptual,Geography,2,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Conceptual,Geography,3,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Conceptual,Voting history and registration,1,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Conceptual,Voting history and registration,2,False,True,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,,ownhome,0.2424288672626352,0.0009673861030313757
+Conceptual,Voting history and registration,3,False,True,7,age + faminc + raceeth + marstat + educ + ownhome + ideo5,age + ideo5,no_vote_2020 + employ,0.24345632649951118,0.0019948453399073474
+Conceptual,Political orientation and engagement,1,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Conceptual,Political orientation and engagement,2,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0
+Conceptual,Political orientation and engagement,3,True,False,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,,,0.24146148115960384,0.0

@@ -1,0 +1,13 @@
+schedule,tolerance,lowest_budget
+Equal cost,0.001,9
+Equal cost,0.002,8
+Equal cost,0.003,7
+Equal cost,0.004,6
+Voting history and registration cost more,0.001,9
+Voting history and registration cost more,0.002,8
+Voting history and registration cost more,0.003,7
+Voting history and registration cost more,0.004,6
+Income and homeownership cost more,0.001,9
+Income and homeownership cost more,0.002,8
+Income and homeownership cost more,0.003,7
+Income and homeownership cost more,0.004,5

@@ -1,0 +1,51 @@
+{
+  "frozen_on": "2026-12-16",
+  "data": "data/clean_modeling_data.csv",
+  "predictor_mapping": "data/predictor_groups.json",
+  "validation_frontier": "results/budget-10/budget-frontier.csv",
+  "outcome": "voted",
+  "intention": "intent",
+  "training_rows": 25738,
+  "test_rows": 6435,
+  "model": "pooled_logistic_regression",
+  "reference_cost": {
+    "name": "Equal cost",
+    "cost_per_optional_predictor_group": 1,
+    "incremental_intention_cost": 0,
+    "units": "hypothetical group count"
+  },
+  "budget_rule": {
+    "reference_budget": 10,
+    "maximum_extra_validation_log_loss": 0.003,
+    "selected_budget": 7
+  },
+  "specifications": [
+    {
+      "name": "Intention only",
+      "budget": 0,
+      "optional_groups": []
+    },
+    {
+      "name": "Budget 7",
+      "budget": 7,
+      "optional_groups": ["faminc", "no_vote_2020", "raceeth", "marstat", "educ", "ownhome", "employ"]
+    },
+    {
+      "name": "Budget 10",
+      "budget": 10,
+      "optional_groups": ["faminc", "no_vote_2020", "raceeth", "region", "marstat", "educ", "ownhome", "employ", "ideo5", "presvote16post"]
+    }
+  ],
+  "primary": {
+    "fit_weight": null,
+    "score_weight": null,
+    "metric": "log_loss",
+    "contrasts": ["budget_7_minus_budget_10", "intention_only_minus_budget_7", "intention_only_minus_budget_10"]
+  },
+  "weight_sensitivity": {
+    "fit_weight": "vvweight",
+    "score_weight": "vvweight",
+    "metric": "log_loss"
+  },
+  "secondary_reporting": ["log_loss_by_intention", "respondent_count_by_intention"]
+}

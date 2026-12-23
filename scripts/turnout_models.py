@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 import statsmodels.api as sm
 from sklearn.metrics import log_loss
-from sklearn.model_selection import StratifiedKFold
+from sklearn.model_selection import PredefinedSplit, StratifiedKFold
 from statsmodels.tools.sm_exceptions import PerfectSeparationError
 
 
@@ -45,6 +45,23 @@ def _fit(train, validation, outcome, columns):
     return result.llf, len(result.params), result.predict(x_val)
 
 
+def weighted_predict(train, test, outcome, columns, weight_column):
+    """Fit a binomial model with normalized survey weights."""
+    x_train, x_test = _design(train, test, columns)
+    if not np.isfinite(x_train).all() or not np.isfinite(x_test).all():
+        raise ValueError("Predictors must be finite.")
+    if np.linalg.matrix_rank(x_train) != x_train.shape[1]:
+        raise ValueError("Training design is rank deficient.")
+    weights = train[weight_column].to_numpy(dtype=float)
+    result = sm.GLM(
+        train[outcome].to_numpy(), x_train, family=sm.families.Binomial(),
+        freq_weights=weights / weights.mean(),
+    ).fit()
+    if not result.converged or not np.isfinite(result.params).all():
+        raise ValueError("Weighted fit did not converge to finite coefficients.")
+    return result.predict(x_test)
+
+
 def _fit_models(train, validation, outcome, intention, predictors, context):
     for name, columns in (
         ("baseline", [intention]),
@@ -73,12 +90,14 @@ def _fit_models(train, validation, outcome, intention, predictors, context):
 
 
 def compare_turnout_models(
-    data, outcome, intention, predictors=(), *, random_state=42, include_intention_scores=False
+    data, outcome, intention, predictors=(), *, random_state=42,
+    include_intention_scores=False, fold_column=None,
 ):
     """Return (model_comparison, fold_scores) DataFrames for binary 0/1 turnout.
 
     With include_intention_scores=True, append a third DataFrame with pooled
     validation log loss and respondent counts by model and intention category.
+    Specify fold_column to reuse assignments 0 through 4 on training rows.
 
     Intention is always categorical. Numeric predictors enter linearly.
     Use a nonnumeric or categorical dtype for categorical predictors.
@@ -95,19 +114,29 @@ def compare_turnout_models(
         raise ValueError("Turnout must contain both binary outcomes, encoded as 0 and 1.")
     sample[intention] = sample[intention].astype("category")
 
-    strata = pd.MultiIndex.from_frame(sample[[intention, outcome]]).factorize()[0]
-    if np.bincount(strata).min() >= 5:
-        stratification = "intention and turnout"
+    if fold_column is not None:
+        if fold_column in columns:
+            raise ValueError("The fold column must be distinct from the modeling columns.")
+        assignments = data[fold_column]
+        if assignments.isna().any() or set(assignments.unique()) != set(range(5)):
+            raise ValueError("Expected fold IDs 0 through 4 on training rows only.")
+        splits = enumerate(PredefinedSplit(assignments.to_numpy(dtype=int)).split())
+        stratification = "preassigned"
     else:
-        strata = sample[outcome].to_numpy(dtype=int)
-        stratification = "turnout only"
-        if np.bincount(strata).min() < 5:
-            raise ValueError("Five-fold stratification requires at least five observations per turnout outcome.")
-    splitter = StratifiedKFold(n_splits=5, shuffle=True, random_state=random_state)
+        strata = pd.MultiIndex.from_frame(sample[[intention, outcome]]).factorize()[0]
+        if np.bincount(strata).min() >= 5:
+            stratification = "intention and turnout"
+        else:
+            strata = sample[outcome].to_numpy(dtype=int)
+            stratification = "turnout only"
+            if np.bincount(strata).min() < 5:
+                raise ValueError("Five-fold stratification requires at least five observations per turnout outcome.")
+        splitter = StratifiedKFold(n_splits=5, shuffle=True, random_state=random_state)
+        splits = enumerate(splitter.split(sample, strata), start=1)
 
     fold_rows = []
     intention_rows = []
-    for fold, (train_idx, val_idx) in enumerate(splitter.split(sample, strata), start=1):
+    for fold, (train_idx, val_idx) in splits:
         train, val = sample.iloc[train_idx], sample.iloc[val_idx]
         y_val = val[outcome].to_numpy(dtype=int)
         groups = val[intention].groupby(val[intention], observed=True).indices if include_intention_scores else {}

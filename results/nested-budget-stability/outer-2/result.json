@@ -1,0 +1,15 @@
+{
+  "outer_fold": 2,
+  "n_validation": 5148,
+  "selected_budget": 7,
+  "selected_predictors": "faminc + no_vote_2020 + raceeth + marstat + ownhome + employ + presvote16post",
+  "reference_budget": 10,
+  "reference_predictors": "faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post",
+  "selected_inner_log_loss": 0.24102777285045263,
+  "reference_inner_log_loss": 0.23889500425358978,
+  "selected_outer_log_loss": 0.24399333962269185,
+  "reference_outer_log_loss": 0.24004675528918387,
+  "extra_outer_log_loss": 0.003946584333507974,
+  "within_tolerance": false,
+  "failed_subsets": 0
+}

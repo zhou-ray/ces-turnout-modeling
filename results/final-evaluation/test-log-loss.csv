@@ -1,0 +1,37 @@
+analysis,model,intention,n_test,log_loss
+Unweighted,Intention only,Overall,6435,0.2629231931063376
+Unweighted,Intention only,definitely,5509,0.2301819305397774
+Unweighted,Intention only,no,119,0.52498744547195
+Unweighted,Intention only,plan before Nov 5,383,0.21250251063116063
+Unweighted,Intention only,probably,293,0.6617848871927129
+Unweighted,Intention only,undecided,131,0.6570500211090614
+vvweight,Intention only,Overall,6435,0.2672413170856227
+vvweight,Intention only,definitely,5509,0.23614523202157595
+vvweight,Intention only,no,119,0.556750397100856
+vvweight,Intention only,plan before Nov 5,383,0.18670098232881563
+vvweight,Intention only,probably,293,0.6777021885373297
+vvweight,Intention only,undecided,131,0.6786375674187789
+Unweighted,Budget 7,Overall,6435,0.24908918978501582
+Unweighted,Budget 7,definitely,5509,0.21370376190531826
+Unweighted,Budget 7,no,119,0.6229423870447715
+Unweighted,Budget 7,plan before Nov 5,383,0.196391823017532
+Unweighted,Budget 7,probably,293,0.6566571879985186
+Unweighted,Budget 7,undecided,131,0.640046897500537
+vvweight,Budget 7,Overall,6435,0.24939987976121625
+vvweight,Budget 7,definitely,5509,0.21664007718977743
+vvweight,Budget 7,no,119,0.574772496859144
+vvweight,Budget 7,plan before Nov 5,383,0.18207559759988373
+vvweight,Budget 7,probably,293,0.6587440960870687
+vvweight,Budget 7,undecided,131,0.6650752469604083
+Unweighted,Budget 10,Overall,6435,0.2477383223570796
+Unweighted,Budget 10,definitely,5509,0.2124545085981147
+Unweighted,Budget 10,no,119,0.6410579801099107
+Unweighted,Budget 10,plan before Nov 5,383,0.18935199920697962
+Unweighted,Budget 10,probably,293,0.6529163456092282
+Unweighted,Budget 10,undecided,131,0.638717648152191
+vvweight,Budget 10,Overall,6435,0.24919131932176591
+vvweight,Budget 10,definitely,5509,0.21748344405697267
+vvweight,Budget 10,no,119,0.5734340285349931
+vvweight,Budget 10,plan before Nov 5,383,0.17660268066087248
+vvweight,Budget 10,probably,293,0.6431943786468177
+vvweight,Budget 10,undecided,131,0.6801305964045046

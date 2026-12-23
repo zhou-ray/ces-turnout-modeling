@@ -1,0 +1,7 @@
+schedule,budget,failure
+Equal cost,7,"fold 1, separate model for intention 'no': Logistic regression did not converge to a finite fit."
+Equal cost,10,"fold 0, separate model for intention 'probably': Logistic regression did not converge to a finite fit."
+Voting history and registration cost more,7,"fold 1, separate model for intention 'no': Logistic regression did not converge to a finite fit."
+Voting history and registration cost more,10,"fold 1, separate model for intention 'no': Logistic regression did not converge to a finite fit."
+Income and homeownership cost more,7,"fold 1, separate model for intention 'no': Logistic regression did not converge to a finite fit."
+Income and homeownership cost more,10,"fold 0, separate model for intention 'probably': Logistic regression did not converge to a finite fit."

@@ -1,0 +1,211 @@
+schedule,budget,predictors,fit_weight,score_weight,intention,cv_log_loss
+Intention only,0,Intention only,equal,equal,Overall,0.2629566841470021
+Intention only,0,Intention only,equal,equal,definitely,0.23021230851958882
+Intention only,0,Intention only,equal,equal,no,0.5244270924945124
+Intention only,0,Intention only,equal,equal,plan before Nov 5,0.2141485508802272
+Intention only,0,Intention only,equal,equal,probably,0.6610749435417905
+Intention only,0,Intention only,equal,equal,undecided,0.6548992294167424
+Intention only,0,Intention only,equal,vvweight,Overall,0.28419351489818173
+Intention only,0,Intention only,equal,vvweight,definitely,0.2534929481336324
+Intention only,0,Intention only,equal,vvweight,no,0.6636163838470075
+Intention only,0,Intention only,equal,vvweight,plan before Nov 5,0.20799724356101407
+Intention only,0,Intention only,equal,vvweight,probably,0.6472530566149689
+Intention only,0,Intention only,equal,vvweight,undecided,0.6637771107427682
+Intention only,0,Intention only,equal,commonweight,Overall,0.22031051036696453
+Intention only,0,Intention only,equal,commonweight,definitely,0.17723247891698027
+Intention only,0,Intention only,equal,commonweight,no,0.6210123843536397
+Intention only,0,Intention only,equal,commonweight,plan before Nov 5,0.16740889963206315
+Intention only,0,Intention only,equal,commonweight,probably,0.6059660169645433
+Intention only,0,Intention only,equal,commonweight,undecided,0.7389832944975047
+Intention only,0,Intention only,vvweight,vvweight,Overall,0.28349426534173716
+Intention only,0,Intention only,vvweight,vvweight,definitely,0.2530625086526448
+Intention only,0,Intention only,vvweight,vvweight,no,0.6337753375729656
+Intention only,0,Intention only,vvweight,vvweight,plan before Nov 5,0.20899787474798437
+Intention only,0,Intention only,vvweight,vvweight,probably,0.6459493918370787
+Intention only,0,Intention only,vvweight,vvweight,undecided,0.666650695741006
+Intention only,0,Intention only,commonweight,commonweight,Overall,0.21558580203981176
+Intention only,0,Intention only,commonweight,commonweight,definitely,0.1736584181010697
+Intention only,0,Intention only,commonweight,commonweight,no,0.6121269037070357
+Intention only,0,Intention only,commonweight,commonweight,plan before Nov 5,0.1699714358160803
+Intention only,0,Intention only,commonweight,commonweight,probably,0.5856569558774901
+Intention only,0,Intention only,commonweight,commonweight,undecided,0.7082753205739305
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,equal,equal,Overall,0.24146148115960386
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,equal,equal,definitely,0.2106518580565435
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,equal,equal,no,0.5073614831073839
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,equal,equal,plan before Nov 5,0.19155763887164853
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,equal,equal,probably,0.6053605589375713
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,equal,equal,undecided,0.627701918696355
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,equal,vvweight,Overall,0.2571925803872363
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,equal,vvweight,definitely,0.22870105936994828
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,equal,vvweight,no,0.6401761480063687
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,equal,vvweight,plan before Nov 5,0.1856415141930198
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,equal,vvweight,probably,0.5872800568398185
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,equal,vvweight,undecided,0.609368498100211
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,equal,commonweight,Overall,0.20352386865342584
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,equal,commonweight,definitely,0.16345315316761658
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,equal,commonweight,no,0.6054183015611547
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,equal,commonweight,plan before Nov 5,0.1476346995151359
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,equal,commonweight,probably,0.5629344477889408
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,equal,commonweight,undecided,0.6685308343185249
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,vvweight,vvweight,Overall,0.25537004245059874
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,vvweight,vvweight,definitely,0.22721974602704556
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,vvweight,vvweight,no,0.6255766601459712
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,vvweight,vvweight,plan before Nov 5,0.18643852612564568
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,vvweight,vvweight,probably,0.5749618245749967
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,vvweight,vvweight,undecided,0.6193239153460154
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,commonweight,commonweight,Overall,0.20365490929128613
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,commonweight,commonweight,definitely,0.16442462114968676
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,commonweight,commonweight,no,0.6098357734376213
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,commonweight,commonweight,plan before Nov 5,0.15788555326223863
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,commonweight,commonweight,probably,0.551654960252676
+Equal cost,7,faminc + no_vote_2020 + raceeth + marstat + educ + ownhome + employ,commonweight,commonweight,undecided,0.6282857562986989
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,equal,Overall,0.23916985066901553
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,equal,definitely,0.2083854795623534
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,equal,no,0.5126599354103164
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,equal,plan before Nov 5,0.18984011300482043
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,equal,probably,0.6014420915656856
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,equal,undecided,0.6193941203011781
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,vvweight,Overall,0.25605942575897467
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,vvweight,definitely,0.22678703058832236
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,vvweight,no,0.6547416664448102
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,vvweight,plan before Nov 5,0.18701963422467044
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,vvweight,probably,0.5857740300493716
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,vvweight,undecided,0.6238665216352116
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,commonweight,Overall,0.20269833069775486
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,commonweight,definitely,0.1626428121159558
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,commonweight,no,0.6019173876141849
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,commonweight,plan before Nov 5,0.1519753658441334
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,commonweight,probably,0.5699365779266846
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,commonweight,undecided,0.6395563062702772
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,vvweight,vvweight,Overall,0.2555244111252467
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,vvweight,vvweight,definitely,0.22662326151343606
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,vvweight,vvweight,no,0.6229148319960021
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,vvweight,vvweight,plan before Nov 5,0.19135957276530763
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,vvweight,vvweight,probably,0.5733580875999796
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,vvweight,vvweight,undecided,0.6420548513805174
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,commonweight,commonweight,Overall,0.20363994486013592
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,commonweight,commonweight,definitely,0.1632736268187162
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,commonweight,commonweight,no,0.6266381800525412
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,commonweight,commonweight,plan before Nov 5,0.1574548400045376
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,commonweight,commonweight,probably,0.5678147451070321
+Equal cost,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,commonweight,commonweight,undecided,0.619165485289633
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,equal,Overall,0.2424288672626352
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,equal,definitely,0.21122739828758585
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,equal,no,0.5073259130986041
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,equal,plan before Nov 5,0.1933364410179147
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,equal,probably,0.6121891333101287
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,equal,undecided,0.6305841800724014
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,vvweight,Overall,0.25797574685581426
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,vvweight,definitely,0.22938407201173666
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,vvweight,no,0.6366355118033895
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,vvweight,plan before Nov 5,0.18870561696909874
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,vvweight,probably,0.590046227957442
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,vvweight,undecided,0.6049548028562516
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,commonweight,Overall,0.2039548919786302
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,commonweight,definitely,0.16328003531523563
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,commonweight,no,0.6178559611770427
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,commonweight,plan before Nov 5,0.14864837293171632
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,commonweight,probably,0.5659025203108745
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,commonweight,undecided,0.6713745038246808
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,vvweight,vvweight,Overall,0.2558619270179951
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,vvweight,vvweight,definitely,0.22772997643398327
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,vvweight,vvweight,no,0.6237290905823001
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,vvweight,vvweight,plan before Nov 5,0.18931258763318784
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,vvweight,vvweight,probably,0.5763779741495488
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,vvweight,vvweight,undecided,0.6106942767416965
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,commonweight,commonweight,Overall,0.20359367637565376
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,commonweight,commonweight,definitely,0.16403214983046474
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,commonweight,commonweight,no,0.6133172358853578
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,commonweight,commonweight,plan before Nov 5,0.1583341125793003
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,commonweight,commonweight,probably,0.5551691577104394
+Voting history and registration cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,commonweight,commonweight,undecided,0.6278997837133634
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,equal,equal,Overall,0.2398571513004103
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,equal,equal,definitely,0.20909918700095353
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,equal,equal,no,0.5087258470083117
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,equal,equal,plan before Nov 5,0.1883917952663097
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,equal,equal,probably,0.6031510162468192
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,equal,equal,undecided,0.6271469259130591
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,equal,vvweight,Overall,0.25650620832308046
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,equal,vvweight,definitely,0.22747787633867073
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,equal,vvweight,no,0.6459724083774373
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,equal,vvweight,plan before Nov 5,0.18708759372772035
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,equal,vvweight,probably,0.5846753700652897
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,equal,vvweight,undecided,0.625055487795578
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,equal,commonweight,Overall,0.20149635546175718
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,equal,commonweight,definitely,0.1617798294515373
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,equal,commonweight,no,0.6044162668740325
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,equal,commonweight,plan before Nov 5,0.14651505555464045
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,equal,commonweight,probably,0.5635808044870582
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,equal,commonweight,undecided,0.6434110835155823
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,vvweight,vvweight,Overall,0.2552161190108764
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,vvweight,vvweight,definitely,0.2266295562382551
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,vvweight,vvweight,no,0.6192902169178811
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,vvweight,vvweight,plan before Nov 5,0.1885661081818738
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,vvweight,vvweight,probably,0.5708052606224517
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,vvweight,vvweight,undecided,0.6441596878967719
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,commonweight,commonweight,Overall,0.20282335547509414
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,commonweight,commonweight,definitely,0.16304235981707296
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,commonweight,commonweight,no,0.620434650788681
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,commonweight,commonweight,plan before Nov 5,0.156477896645131
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,commonweight,commonweight,probably,0.5577525311780678
+Voting history and registration cost more,10,faminc + no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5,commonweight,commonweight,undecided,0.6221812037435198
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,equal,Overall,0.2424288672626352
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,equal,definitely,0.21122739828758585
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,equal,no,0.5073259130986041
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,equal,plan before Nov 5,0.1933364410179147
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,equal,probably,0.6121891333101287
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,equal,undecided,0.6305841800724014
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,vvweight,Overall,0.25797574685581426
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,vvweight,definitely,0.22938407201173666
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,vvweight,no,0.6366355118033895
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,vvweight,plan before Nov 5,0.18870561696909874
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,vvweight,probably,0.590046227957442
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,vvweight,undecided,0.6049548028562516
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,commonweight,Overall,0.2039548919786302
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,commonweight,definitely,0.16328003531523563
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,commonweight,no,0.6178559611770427
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,commonweight,plan before Nov 5,0.14864837293171632
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,commonweight,probably,0.5659025203108745
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,equal,commonweight,undecided,0.6713745038246808
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,vvweight,vvweight,Overall,0.2558619270179951
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,vvweight,vvweight,definitely,0.22772997643398327
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,vvweight,vvweight,no,0.6237290905823001
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,vvweight,vvweight,plan before Nov 5,0.18931258763318784
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,vvweight,vvweight,probably,0.5763779741495488
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,vvweight,vvweight,undecided,0.6106942767416965
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,commonweight,commonweight,Overall,0.20359367637565376
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,commonweight,commonweight,definitely,0.16403214983046474
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,commonweight,commonweight,no,0.6133172358853578
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,commonweight,commonweight,plan before Nov 5,0.1583341125793003
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,commonweight,commonweight,probably,0.5551691577104394
+Income and homeownership cost more,7,faminc + no_vote_2020 + raceeth + marstat + educ + employ,commonweight,commonweight,undecided,0.6278997837133634
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,equal,Overall,0.2403141011619891
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,equal,definitely,0.20950157050611481
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,equal,no,0.512211867814622
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,equal,plan before Nov 5,0.18956505396757137
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,equal,probably,0.6050300309788857
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,equal,undecided,0.6218658669970385
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,vvweight,Overall,0.2574119103451278
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,vvweight,definitely,0.2279037662176253
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,vvweight,no,0.6456359533806422
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,vvweight,plan before Nov 5,0.18705562267678386
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,vvweight,probably,0.590761201986684
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,vvweight,undecided,0.6369321552333325
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,commonweight,Overall,0.2039572818957684
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,commonweight,definitely,0.16360444719258646
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,commonweight,no,0.597715841126929
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,commonweight,plan before Nov 5,0.15379774855428507
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,commonweight,probably,0.5802377900419862
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,equal,commonweight,undecided,0.6378164460683693
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,vvweight,vvweight,Overall,0.25626512237618804
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,vvweight,vvweight,definitely,0.22731064030766113
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,vvweight,vvweight,no,0.6128323821257208
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,vvweight,vvweight,plan before Nov 5,0.19108744660522275
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,vvweight,vvweight,probably,0.5762723733499202
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,vvweight,vvweight,undecided,0.6497752929593187
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,commonweight,commonweight,Overall,0.2048670864468451
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,commonweight,commonweight,definitely,0.1640923682640407
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,commonweight,commonweight,no,0.6195518974835507
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,commonweight,commonweight,plan before Nov 5,0.15944293830858153
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,commonweight,commonweight,probably,0.5801753393074282
+Income and homeownership cost more,10,no_vote_2020 + raceeth + region + marstat + educ + ownhome + employ + ideo5 + presvote16post,commonweight,commonweight,undecided,0.6200127288476192
